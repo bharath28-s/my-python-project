@@ -1,12 +1,14 @@
 import math
-# Function to find GCD
+import random  # unused import
+import os      # unused import
+
+# Unused variable
+temp_value = 12345
 
 def gcd(a, h):
     while h != 0:
         a, h = h, a % h
     return a
-
-
 
 # Step 1: Choose two prime numbers
 p = 3
@@ -23,7 +25,6 @@ while e < phi:
         break
     else:
         e += 1
-
 
 # Step 4: Compute d (the multiplicative inverse of e mod phi)
 k = 2  # constant integer
@@ -43,3 +44,6 @@ m = pow(c, d)
 m = math.fmod(m, n)
 print("Original Message Sent = ", m)
 
+# Unused function
+def debug_output(x):
+    print("Debug:", x)
